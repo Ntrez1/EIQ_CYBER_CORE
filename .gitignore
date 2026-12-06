@@ -5,3 +5,6 @@ config.conf
 *.tmp
 modules/
 wg_vpn.conf
+*.m4a
+*.wav
+
