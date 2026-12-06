@@ -1,6 +1,5 @@
 #!/bin/bash
 
-# Warna
 CYAN='\033[1;36m'
 GREEN='\033[1;32m'
 RED='\033[1;31m'
@@ -8,9 +7,9 @@ NC='\033[0m'
 
 clear
 
-# 1. Info Sistem (Pastikan fastfetch sudah terinstall)
+# 1. Info Sistem
 if command -v fastfetch &> /dev/null; then
-    fastfetch --logo ~/.config/fastfetch/eiq_logo.txt --logo-type file
+    fastfetch --logo ~/.config/fastfetch/eiq_logo.txt --logo-type file 2>/dev/null
 fi
 
 # 2. Header
@@ -48,4 +47,4 @@ case $pilihan in
     09|9) pkg update && pkg upgrade -y ;;
     00|0|exit) echo "Keluar dari EIQ Nexus..."; exit ;;
     *) echo "Pilihan tidak valid." ;;
-
+esac
