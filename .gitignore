@@ -3,4 +3,5 @@
 lauh_mahfuz.json
 config.conf
 *.tmp
-
+modules/
+wg_vpn.conf
